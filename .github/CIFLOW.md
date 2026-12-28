@@ -137,7 +137,6 @@ flowchart TD
 | Workflow | Purpose | Trigger |
 |----------|---------|---------|
 | `bump-version.yml` | Bump version numbers | Manual dispatch |
-| `build-dependabot.yml` | Build Dependabot PRs | Dependabot PRs |
 | `jira-description-to-pr.yml` | Sync JIRA description to PR body | Manual trigger |
 | `delete-old-draft-releases.yml` | Clean up stale draft releases | Scheduled |
 | `sync-labels.yml` | Sync issue labels | Scheduled |
