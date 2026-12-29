@@ -125,11 +125,11 @@ epsilon-runtime-eclipse/
 ### Build & Quality
 - **Maven 3.9.4** with Maven Wrapper (`./mvnw`)
 - **flatten-maven-plugin 1.1.0** — CI-friendly `${revision}` versioning
-- **JaCoCo 0.8.12** — code coverage
+- **JaCoCo 0.8.16** — code coverage
 - **SonarQube (sonar-maven-plugin 3.9.1.2184)** — static analysis
 - **Surefire 3.5.1** — test execution with JDK 21 module opens
 - **Logback 1.5.12 / SLF4J 2.0.15** — logging
-- **Lombok 1.18.34** — boilerplate reduction (with delombok plugin)
+- **Lombok 1.18.48** — boilerplate reduction (with delombok plugin)
 
 ## Build Commands
 
